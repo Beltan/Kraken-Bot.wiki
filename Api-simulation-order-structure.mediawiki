@@ -7,5 +7,4 @@
       [price] -> decision.price
    [vol] -> decision.quantity - order volume in coins (not currency)
    [vol_exec] -> volume already executed
-   [fee] -> order comission
    [price] -> average execution price (for simulation purposes will be the same as the decision.price unless it is a market order)
